@@ -1,0 +1,12 @@
+{
+  "name": "student-project-management-monorepo",
+  "version": "1.0.0",
+  "description": "Student Project Management System - MERN Stack Hackathon",
+  "scripts": {
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "seed": "cd backend && npm run seed",
+    "test": "cd backend && npm test",
+    "build": "cd frontend && npm run build"
+  }
+}
